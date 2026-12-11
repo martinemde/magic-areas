@@ -43,10 +43,14 @@ repos:
           - --format=custom
           - --configfile=pyproject.toml
         files: ^(custom_components|tests)/.+\.py$
-  - repo: https://github.com/pre-commit/mirrors-isort
-    rev: v5.10.1
+  - repo: https://github.com/PyCQA/isort
+    rev: 5.10.1
     hooks:
       - id: isort
+        types: [python]
+        types_or: []
+        args: []
+        require_serial: false
   - repo: local
     hooks:
       - id: pylint
